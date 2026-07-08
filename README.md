@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Bess 👋
 
-<!--
-**drbesskhaoya/drbesskhaoya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a medical doctor with a growing interest in Healthcare AI, clinical data science, and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently learning Python and building practical healthcare projects to combine medicine with technology.
+
+My long-term goal is to contribute to AI systems that improve patient care, clinical decision support, and medical research.
+
+---
+
+## 🌱 Currently Learning
+
+- Python
+- Git & GitHub
+- Data Science
+- Machine Learning
+- Healthcare AI
+
+---
+
+## 🎯 Career Goal
+
+To work at the intersection of medicine and artificial intelligence, developing safe and practical AI solutions for healthcare.
+
+---
+
+## 📚 Current Focus
+
+Building a strong foundation in Python before progressing to data science, machine learning, and healthcare AI.
+
+
